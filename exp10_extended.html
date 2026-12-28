@@ -1,0 +1,41 @@
+<html>
+<head>
+<title>ShopEase</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { margin: 0; }
+.navbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; background-color: #222; padding: 1em; }
+a, label { color: white; text-decoration: none; margin: 0.5em; }
+label { font-size: 2em; }
+#check { display: none; }
+.menu { display: none; order: 1; width: 100%; text-align: center; }
+.menu a { display: block; }
+#check:checked ~ .menu { display: block; }
+@media (min-width: 769px) {
+  label { display: none; }
+  .menu, #check:checked ~ .menu { display: flex; order: 0; width: auto; }
+}
+</style>
+</head>
+<body>
+<div class="navbar">
+<div><a href="#"><b>ShopEase</b></a></div>
+<input type="checkbox" id="check">
+<label for="check">&#9776;</label>
+<div class="menu">
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">Categories</a>
+<a href="#">Deals</a>
+<a href="#">Contact</a>
+</div>
+<div>
+<a href="#">Cart &#128722;</a>
+<a href="#">Login</a>
+</div>
+</div>
+<h2>Welcome to ShopEase!</h2>
+<p>Your one-stop destination for all shopping needs.</p>
+<p><b>Shaurya Dubey - 2026B15410215</b></p>
+</body>
+</html>

@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FindIt - Lost and Found Portal</title>
+
+    <style>
+        /* Basic Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7fb;
+            color: #333;
+        }
+
+        /* Navigation Bar */
+        header {
+            background-color: #172554;
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 30px;
+        }
+
+        header span {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        /* Home Section */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background-color: #dbeafe;
+        }
+
+        .hero h2 {
+            font-size: 35px;
+            color: #172554;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background-color: #2563eb;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        /* Search Section */
+        .search {
+            text-align: center;
+            padding: 35px;
+        }
+
+        input, select, textarea {
+            padding: 12px;
+            margin: 10px;
+            width: 250px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Items Section */
+        #items {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .item {
+            background-color: white;
+            width: 250px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .item h3 {
+            margin: 12px;
+            color: #172554;
+        }
+
+        .item p {
+            margin: 8px;
+        }
+
+        .emoji {
+            font-size: 45px;
+        }
+
+        /* Report Form */
+        #report {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #dbeafe;
+        }
+
+        form {
+            background-color: white;
+            max-width: 450px;
+            margin: 25px auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        form input, form select,
+        form textarea {
+            width: 100%;
+            margin: 10px 0;
+        }
+
+        form button {
+            width: 100%;
+        }
+
+        /* About Section */
+        .about {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: 20px auto;
+            line-height: 1.6;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            line-height: 1.8;
+        }
+
+        /* Hover Effect */
+        button:hover, .btn:hover {
+            background-color: #1e40af;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <h1>Find<span>It</span></h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#items">Items</a>
+            <a href="#report">Report Item</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <h2>Lost Something? Find It Here!</h2>
+
+        <p>
+            A smart platform to connect people with
+            their lost and found belongings.
+        </p>
+
+        <a href="#report" class="btn">Report an Item</a>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search">
+        <h2>Search for Your Lost Item</h2>
+
+        <input type="text" placeholder="Enter item name...">
+
+        <button>Search</button>
+    </section>
+
+    <!-- Items Section -->
+    <section id="items">
+        <h2>Recently Reported Items</h2>
+
+        <div class="container">
+
+            <div class="item">
+                <div class="emoji">📱</div>
+                <h3>Mobile Phone</h3>
+                <p>Location: College Library</p>
+                <p>Status: Lost</p>
+            </div>
+
+            <div class="item">
+                <div class="emoji">🎒</div>
+                <h3>Black Backpack</h3>
+                <p>Location: College Canteen</p>
+                <p>Status: Found</p>
+            </div>
+
+            <div class="item">
+                <div class="emoji">👓</div>
+                <h3>Eye Glasses</h3>
+                <p>Location: Classroom 204</p>
+                <p>Status: Lost</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Report Item Section -->
+    <section id="report">
+        <h2>Report a Lost or Found Item</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="text" placeholder="Item Name" required>
+
+            <select required>
+                <option value="">Select Item Status</option>
+                <option>Lost</option>
+                <option>Found</option>
+            </select>
+
+            <input type="text" placeholder="Location" required>
+
+            <input type="date" required>
+
+            <textarea placeholder="Describe your item"></textarea>
+
+            <button type="submit">Submit Report</button>
+        </form>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About FindIt</h2>
+
+        <p>
+            FindIt is a smart Lost and Found Portal designed
+            to help students find their lost belongings.
+            It provides a simple platform where users can
+            report lost and found items and connect with
+            their owners.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 FindIt | Smart Lost and Found Portal</p>
+        <p>Designed by B.Tech First Year Students</p>
+    </footer>
+
+</body>
+</html>

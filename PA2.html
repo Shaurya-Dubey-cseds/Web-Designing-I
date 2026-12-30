@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+        }
+        .header{
+            background-color: brown;
+            padding: 10px;
+            color: white;
+            align-content: center;
+            text-align: center
+            margin-bottom: 10px;
+ }
+ .grid{display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 15px; }
+ .card { background-color: white; padding: 10px; border: 1px solid #0f0606; border-radius: 5px;text-align: center; }
+ @media (min-width: 992px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+ @media (max-width: 991px; min-width: 601px) { .grid { grid-template-columns:repeat(2,1fr); grir} }
+    @media (max-width: 600px) { .grid { grid-template-columns:repeat(1,1fr); } }
+    </style>    
+    <body>
+    <div class="header">
+        <h3>Online Book Store</h3></div>
+        <div class="grid">
+            <div class="card">
+                <h4 style="background-color: pink;height: 50px;">JAVA PROGRAMMING</h4>
+                <p>374</p>
+            </div>
+            <div class="card">
+                <h4 style="background-color: pink;height: 50px;">PYTHON PROGRAMMING</h4>
+                <p>776</p>
+            </div>
+            <div class="card">
+                <h4 style="background-color: pink;height: 50px;"  >HTML</h4>
+                <p>998</p>
+            </div>
+            <div class="card">
+                <h4 style="background-color: pink;height: 50px;">CSS</h4>
+                <p>2567</p>
+            </div>
+            <div class="card">
+                <h4 style="background-color: pink;height: 50px;">AI BASICS</h4>
+                <p>9877</p>
+            </div>
+            <div class="card">
+                <h4 style="background-color: pink;height: 50px;">C++</h4>
+                <p>6000</p>
+            </div>
+        </div>
+        <h6 style="margin-bottom: 10%;text-align: center;">@Online Book Store</h6>
+        <p><b>Shaurya Dubey - 2026B15410215</b></p>
+    </body>
+</head>
+<body>
+    
+</body>
+</html>
